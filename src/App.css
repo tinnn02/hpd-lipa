@@ -1,0 +1,32 @@
+.desno {
+    text-align: right;
+}
+
+.app {
+    min-height: 500px;
+}
+
+.hpd-pozadina {
+    background-color: #6aaa2e;
+    padding: 2rem;
+    border-radius: 8px;
+}
+
+.hpd-kartica {
+    background-color: white;
+    border-radius: 6px;
+    padding: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+.hpd-kartica-godina {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #444;
+    margin-bottom: 0.4rem;
+}
+
+.hpd-kartica-tekst {
+    font-size: 0.9rem;
+    color: #555;
+}
